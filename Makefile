@@ -5,28 +5,24 @@ SHELL := /bin/sh
 
 NPM ?= npm
 
-.PHONY: help doctor setup install dev stop fmt check test verify build clean preview deployment-validate
+.PHONY: help doctor setup worktree-setup install dev stop fmt check test verify build clean preview deployment-validate
 
 ##@ Unix runbook v1.1
 help: ## Show commands and side effects; the default target changes nothing
 	@printf 'Portfolio — Unix runbook v1.1\n\n  First run: make setup\n  Develop:   make dev\n  Checks:    make check\n  Export:    make build\n'
 	@awk 'BEGIN {FS = ":.*## "} /^##@/ {printf "\n%s\n", substr($$0, 5)} /^[a-zA-Z0-9_-]+:.*## / {printf "  %-20s %s\n", $$1, $$2}' $(MAKEFILE_LIST)
 
-doctor: ## Diagnose required tools and lockfile; installs nothing
-	@failed=0; \
-	for tool in git node "$(NPM)"; do \
-		if command -v "$$tool" >/dev/null 2>&1; then printf 'OK: %s\n' "$$tool"; \
-		else printf 'ERROR: missing %s\n' "$$tool" >&2; failed=1; fi; \
-	done; \
-	if command -v node >/dev/null 2>&1; then \
-		node -e 'if (Number(process.versions.node.split(".")[0]) < 24) { console.error("ERROR: Node.js 24 or later required"); process.exit(1); }' || failed=1; \
-	fi; \
-	if test -f package-lock.json; then printf 'OK: package-lock.json\n'; \
-	else printf 'ERROR: missing package-lock.json\n' >&2; failed=1; fi; \
-	exit $$failed
+doctor: ## Diagnose checkout readiness without changing files
+	@command -v node >/dev/null 2>&1 || { printf 'Install Node.js 24 or later, then run make setup.\n' >&2; exit 1; }
+	@node scripts/setup-checkout.mjs doctor "$(NPM)"
 
-setup: doctor ## Install locked dependencies (network); preserve config and lockfile
-	$(NPM) ci
+setup: ## Install locked dependencies (network) and connect checkout-relative Git hooks
+	@command -v node >/dev/null 2>&1 || { printf 'Install Node.js 24 or later, then run make setup.\n' >&2; exit 1; }
+	@node scripts/setup-checkout.mjs setup "$(NPM)"
+
+worktree-setup: ## Prepare this linked worktree; install dependencies only when needed
+	@command -v node >/dev/null 2>&1 || { printf 'Install Node.js 24 or later, then run make setup.\n' >&2; exit 1; }
+	@node scripts/setup-checkout.mjs worktree-setup "$(NPM)"
 
 install: setup ## Compatibility alias for setup
 
@@ -39,14 +35,13 @@ stop: ## No background services are owned; foreground servers use Ctrl-C
 fmt: ## Rewrite supported source and documentation formatting
 	$(NPM) run format
 
-check: ## Run formatting, lint, FSD and type checks without production build
+check: ## Run formatting, lint, FSD, types and SkillsX checks without production build
 	$(NPM) run check:project
 
-test: ## Unsupported: no autonomous behavioral test suite is configured yet
-	@printf 'Unsupported: no autonomous behavioral test suite is configured. Architecture checks are in make check.\n' >&2
-	@exit 2
+test: ## Run autonomous Git-hook regression tests once
+	python3 scripts/checks/test-hooks.py
 
-verify: check test ## Sequential check then test; currently fails at unsupported test; no build
+verify: check test ## Sequential check then test; no build
 
 build: ## Generate the static out/ artifact; does not publish
 	$(NPM) run build
