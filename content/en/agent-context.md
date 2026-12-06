@@ -1,29 +1,24 @@
-## Start with the repository
+## Start with how the repository already works
 
-I use coding agents in everyday engineering work. My starting point is project documentation: what the system does, where decisions live, and which constraints a change must respect.
+When I bring a coding agent into a project, I first look at how the team runs the application, checks changes, and ships them. I collected an audit checklist, templates, and an adoption sequence in [Project Harness](https://github.com/gertyhiler/project-harness). The audit shows which conventions already work and where the agent needs more context.
 
-A useful context file should help someone make the next decision. It should explain the project rather than repeat generic advice about writing good code.
+## Give the agent an entry point
 
-## Give the task a boundary
+The root `AGENTS.md` explains the project's boundaries and points to its documentation, commands, and working rules. The `.agents/` directory holds agent instructions, skills, and scripts. Stack commands, environments, and decisions live with the project. Reusable procedures can live in skills, with their sources and versions recorded using [SkillsX](https://github.com/gertyhiler/skillsx).
 
-Before implementation, describe the behavior that should change and how to verify it. Separate the facts already established from assumptions that still need checking.
+I document worktree setup alongside the code. A fresh checkout should tell you how to install dependencies and what local configuration is needed to repeat the checks.
 
-For this portfolio, the boundary is concrete: content lives in Git, pages are exported as static files, and there is no server to operate. A feature that needs a database would change that decision.
+## Give people and agents the same commands
 
-## Make the result reviewable
+In [this portfolio's repository](https://github.com/gertyhiler/gertyhiler.github.io), `make help` lists the available commands. `make check` runs static checks, `make verify` adds tests, and `make build` produces the static site separately. The command contract describes what each command does. The implementation follows the project's stack.
 
-A change should come with a small explanation: what changed, why it changed, what was checked, and what remains uncertain. Running a build is useful evidence, but it does not show whether a page reads well on a phone.
+Put rules that can be checked into tooling. For example, the portfolio's pull request workflow runs checks and builds for a subpath to catch broken links under a deployment base path. A browser review answers a different question about whether the page is readable and its navigation works.
+
+## From a change to a release
 
 ```text
-Understand the task
-  → inspect the project
-  → implement a bounded change
-  → check behavior and review the diff
-  → report evidence and remaining questions
+Repository audit → rules and commands → implementation
+                 → checks → review → release decision
 ```
 
-## Keep the process close to the work
-
-I want the public example to live in a real repository that I use and maintain. This website is a place to develop that example, with its decisions and checks visible alongside the code.
-
-The next step is to demonstrate a complete change through an issue and a reviewed pull request. That example is still to be published.
+Before implementation, I describe the intended behavior and how to verify it. Afterwards, I record what passed, what remains open, and whether the change reached the live environment. Release approval follows the project's own rules. Start with the [audit checklist](https://github.com/gertyhiler/project-harness/blob/main/audit.md) and adopt the parts your repository needs.

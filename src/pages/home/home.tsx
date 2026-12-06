@@ -14,7 +14,7 @@ export function Home({ locale }: { locale: Locale }) {
       <HomeIntro locale={locale} source={source} />
       <SelectedWork locale={locale} source={source} />
       <div className={styles.columns}>
-        <PersonalProjects locale={locale} source={source} />
+        <PersonalProjects source={source} />
         <WritingSummary locale={locale} source={source} />
       </div>
       <AboutProfile locale={locale} source={source} />

@@ -7,11 +7,11 @@
     "draft": false
   },
   "agent-context": {
-    "title": "Giving coding agents a useful starting point",
-    "summary": "The way I want an agent to work starts with the repository: its context, its boundaries, and its definition of done.",
+    "title": "Project Harness for an existing repository",
+    "summary": "Repository instructions, shared commands, reproducible worktrees, and checks that support review.",
     "company": "",
     "kind": "writing",
-    "draft": true
+    "draft": false
   },
   "nextjs-performance": {
     "title": "Next.js performance beyond the interface",

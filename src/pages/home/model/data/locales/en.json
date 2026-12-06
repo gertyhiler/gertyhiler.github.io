@@ -4,10 +4,13 @@
   "bio": "I build web applications and work across backend development, infrastructure, and delivery. My core stack is TypeScript, React, and Next.js.",
   "now": "Currently deepening my work in backend engineering and DevOps.",
   "selected": "Selected work",
-  "projects": "Small things I use",
+  "projects": "Projects and tools",
   "lan": "Share files and messages on a trusted local network.",
   "dotfiles": "My everyday tools, configured in the open.",
-  "noteDesc": "Project context, bounded tasks, review, and evidence that a change works.",
-  "noteMeta": "Engineering practice · Draft",
-  "aboutText": "My background is in frontend development and information security education. These days I spend more time on backend systems, infrastructure, and the processes around shipping software."
+  "noteDesc": "Repository instructions, shared commands, reproducible worktrees, and checks that support review.",
+  "noteMeta": "Engineering practice",
+  "aboutText": "My background is in frontend development and information security education. These days I spend more time on backend systems, infrastructure, and the processes around shipping software.",
+  "harness": "A practical guide to setting up coding agents in an existing repository.",
+  "skillsx": "A Node.js CLI for installing and verifying agent skills from a versioned registry.",
+  "linkRouter": "A macOS menu bar app that routes links to Chrome profiles."
 }

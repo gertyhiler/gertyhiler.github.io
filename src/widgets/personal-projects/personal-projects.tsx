@@ -1,31 +1,35 @@
-import { dictionaries, type Locale } from "@/shared/lib/i18n";
 import styles from "./personal-projects.module.css";
+
+const repositories = [
+  { name: "Project Harness", slug: "project-harness", key: "harness" },
+  { name: "SkillsX", slug: "skillsx", key: "skillsx" },
+  { name: "Link Router", slug: "link-router", key: "linkRouter" },
+  { name: "lan-share", slug: "lan-share", key: "lan" },
+  { name: "dotfiles", slug: "dotfiles", key: "dotfiles" },
+] as const;
+
 export function PersonalProjects({
-  locale,
   source,
 }: {
-  locale: Locale;
-  source: { projects: string; lan: string; dotfiles: string };
+  source: { projects: string } & Record<
+    (typeof repositories)[number]["key"],
+    string
+  >;
 }) {
-  const t = { ...dictionaries[locale], ...source };
   return (
     <section
       className={styles["section"] + " " + styles["content"]}
       id="projects"
     >
-      <h2>{t.projects}</h2>
-      <div className={styles["project"]}>
-        <a href="https://github.com/gertyhiler/lan-share">
-          lan-share <span aria-hidden="true">↗</span>
-        </a>
-        <p>{t.lan}</p>
-      </div>
-      <div className={styles["project"]}>
-        <a href="https://github.com/gertyhiler/dotfiles">
-          dotfiles <span aria-hidden="true">↗</span>
-        </a>
-        <p>{t.dotfiles}</p>
-      </div>
+      <h2>{source.projects}</h2>
+      {repositories.map(({ name, slug, key }) => (
+        <div className={styles["project"]} key={slug}>
+          <a href={`https://github.com/gertyhiler/${slug}`}>
+            {name} <span aria-hidden="true">↗</span>
+          </a>
+          <p>{source[key]}</p>
+        </div>
+      ))}
     </section>
   );
 }
