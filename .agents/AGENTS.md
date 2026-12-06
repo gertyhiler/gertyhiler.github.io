@@ -17,7 +17,7 @@ Only `.gitkeep` is tracked in empty zones. GitHub Issues in `gertyhiler/gertyhil
 
 ## Skills and precedence
 
-`skills-lock.json` preserves the installed-source records copied with reusable skills. External/shared copies remain unchanged. Local adapters use the `portfolio-*` prefix and are not in the lock file. `docs/agents/skill-port.md` explains the port and omissions.
+[SkillsX](https://github.com/gertyhiler/skillsx) tracks installed packages in [`skills.registry.json`](skills.registry.json). Codex reads the canonical `skills/` directory directly. Run `npm run skills:verify` to check all tracked package bytes and detect unregistered skills. For source pins, restoration and local adapters, see the [skill port](../docs/agents/skill-port.md).
 
 - Load `feature-sliced-design` + `organize-module-code` for source changes; project naming and taxonomy override the generic baseline.
 - `portfolio-ui-styling` applies the accepted design instead of Logistics Figma dimensions, fonts or CMS rules.

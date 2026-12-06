@@ -6,6 +6,7 @@
 | `npm run lint`              | Next/TypeScript/a11y lint, module taxonomy and project boundaries |
 | `npm run test:architecture` | Steiger FSD checks with documented local exceptions               |
 | `npm run typecheck`         | Generated route types and strict TypeScript                       |
+| `npm run skills:verify`     | SkillsX registry coverage and installed file integrity            |
 | `npm run check:project`     | All checks above                                                  |
 | `npm run build`             | Static export, including build-time server-only content reads     |
 | `npm run check`             | Project gate plus production export                               |

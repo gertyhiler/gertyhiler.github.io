@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "categories": {},
+  "sources": {
+    "portfolio-skill-snapshot": {
+      "type": "git",
+      "url": "https://github.com/gertyhiler/gertyhiler.github.io.git",
+      "ref": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+    }
+  },
+  "agents": {
+    "codex": {
+      "transport": "direct"
+    }
+  },
+  "skills": {
+    "accessibility": {
+      "hashes": {
+        "payload": "sha256:be6cf267e1c40c05311428d2e0d6e631cf812234e72d7922e72d711346064579",
+        "metadata": null
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/accessibility",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "ask-matt": {
+      "hashes": {
+        "payload": "sha256:e449a0622b8d3394aa1a14f7ea54ad99b15e96f4185226232574d6fd883d2280",
+        "metadata": "sha256:bdffbc5a0a99ed1b6ef3253d251d755fd18162b9845972e380007f844b09b05c"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/ask-matt",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "code-review": {
+      "hashes": {
+        "payload": "sha256:7a69804beeda2edbf0cebb788a49571ca6c49cdb3c9d1e4d700c331ed8ee9992",
+        "metadata": "sha256:8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/code-review",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "codebase-design": {
+      "hashes": {
+        "payload": "sha256:3b06980372c7adf97c10282e90c8711cbd0d51ed6676fc55e92747ebd28ae2a1",
+        "metadata": "sha256:edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/codebase-design",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "deliver-figma-section": {
+      "hashes": {
+        "payload": "sha256:9ff65f7e771e28e3d5a2fc8500288bd82b2f73bcb069dbcd4270e37d952f6b74",
+        "metadata": "sha256:899ca8f1aa6a45abdb38f0b0b1c75359b69bdd0a47d954ad5f5624a98f9e7607"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/deliver-figma-section",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "design-match-review": {
+      "hashes": {
+        "payload": "sha256:92ab49325c569c8a174b73d9503cf92df9ca763cca6519861c9c2dace46886b8",
+        "metadata": "sha256:3c4d4370b15ba5ff7ce211845a9c9d825c8d87d0ddcf3cc89c7ecfd4d5ac8863"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/design-match-review",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "design-project-tests": {
+      "hashes": {
+        "payload": "sha256:54aadb14f4b03005b6cfb41d6d7778aae2ac20e15000addb8067b00aed4639b3",
+        "metadata": "sha256:9b48804d0c68624f6c8e93acc462d5f51689a89787e1e2299850330b318d1ee3"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/design-project-tests",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "diagnosing-bugs": {
+      "hashes": {
+        "payload": "sha256:9792f8709aa3bcf1cf12fcde92140b740e30774cdc17ffd390248477b51f1bff",
+        "metadata": "sha256:3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/diagnosing-bugs",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "feature-sliced-design": {
+      "hashes": {
+        "payload": "sha256:f11c7404ae47747718ba807e534d59db78a4f6efb0863e81107de80a747fff6b",
+        "metadata": null
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/feature-sliced-design",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "figma-container-query-layout": {
+      "hashes": {
+        "payload": "sha256:9a7f0d54ececf296b1d0a5bdfe08445f00f01ae505f9fdef585f38599d3d7b66",
+        "metadata": "sha256:1f29ec0cf4209db7280e3d4eb6151bb1e0209be8c65f7f747635eccaa442783f"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/figma-container-query-layout",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "figma-json-to-ui-block": {
+      "hashes": {
+        "payload": "sha256:481eaa03047d9ab2a777d3235f2ac70f32e8dac22292bcd0da1195189343db95",
+        "metadata": "sha256:ea1d791c83b2843eb161739cf847ecea259473193e8a9cc9b2e7698336fab7d6"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/figma-json-to-ui-block",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "frontend-design": {
+      "hashes": {
+        "payload": "sha256:06da9541f7807692c162286422c8852fd1cf6d43a84e7ecf6829a32d46532c7f",
+        "metadata": null
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/frontend-design",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "github-matt-workflow": {
+      "hashes": {
+        "payload": "sha256:c67189efd96bf9c63288adec8200acbc3acbfab4307aded41ce55e5440a9e1ae",
+        "metadata": "sha256:3c76f138abd887136f08f0ba0c87edb0e90a05e46ec9fb66725b32e6c6485186"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/github-matt-workflow",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "grill-with-docs": {
+      "hashes": {
+        "payload": "sha256:66c0b6e68957c62b9ee1330b6cafa7f251570810818a5a1ee65c11b30b406df0",
+        "metadata": "sha256:94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/grill-with-docs",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "grilling": {
+      "hashes": {
+        "payload": "sha256:47f8a2327c53dbd5456fda0f2a24c7e5fb9e1a61bbe3535ecab36f2895fb6177",
+        "metadata": "sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/grilling",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "implement": {
+      "hashes": {
+        "payload": "sha256:1a146c665e846fbabfa65d26fd77c31ba4e1a2fd07d1a4cd7fff527f7841e9cd",
+        "metadata": "sha256:8970a8596ade0c28ab427f41a4ea242d6bdf6186c59ebf55e1238dbecaab79dc"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/implement",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "improve-codebase-architecture": {
+      "hashes": {
+        "payload": "sha256:cfed17383f94cb3dbc88dd70b83550208d9075166a8b809cadf885ebd31c8398",
+        "metadata": "sha256:c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/improve-codebase-architecture",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "model-content-data": {
+      "hashes": {
+        "payload": "sha256:8dcb1d6c8a0e48b547aab7625ee3c1f211acf4ce91546784068d1f59e9392e72",
+        "metadata": "sha256:0a0b580130c5ddfc34f7cf47c96fc1f2692a642e09bca67b65ee24bd2e1c599c"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/model-content-data",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "next-dev-loop": {
+      "hashes": {
+        "payload": "sha256:18d071fcaa4c7bacd3def7cf369459c499f449989cf8c1fb076972eb08e7fa39",
+        "metadata": null
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/next-dev-loop",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "nextjs-debug": {
+      "hashes": {
+        "payload": "sha256:79efbf43b069e89bb866acc974194be532e30ac0586717fd688d64447e58fa68",
+        "metadata": "sha256:3b3368c24a7b5b79652634ebc2d2a151df3e294bf7720bdd2b9e26615d2dc66d"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/nextjs-debug",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "node": {
+      "hashes": {
+        "payload": "sha256:506eab9826730d14b55d87a1201da229cd8697f8d57ca997f1e48a8acd879581",
+        "metadata": null
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/node",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "organize-module-code": {
+      "hashes": {
+        "payload": "sha256:fc6586a533f7ca3b0c40caa39f184cb469d7a9b79079156c235c9e8443000c13",
+        "metadata": "sha256:e39792951fcf2e84696c9de81e296f4b9ab55b8b37a764ec83779fb277e1957a"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/organize-module-code",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "portfolio-browser-review": {
+      "hashes": {
+        "payload": "sha256:869c1f253ab67ba74432404b33a31602e5c2f8246c51a2030ddf0c68952c98de",
+        "metadata": null
+      }
+    },
+    "portfolio-test-policy": {
+      "hashes": {
+        "payload": "sha256:a480110c0a4822a554681ca3cbdd96e0b745636be50a2f40a1f608f5e746303a",
+        "metadata": null
+      }
+    },
+    "portfolio-ui-styling": {
+      "hashes": {
+        "payload": "sha256:c2a550ea514e83179ba3691761029f873a1e9bf7dfb3cee6147d180f8d924a11",
+        "metadata": null
+      }
+    },
+    "premium-animation": {
+      "hashes": {
+        "payload": "sha256:e0a5dca311df4e8b5035b6ddc75effe91365be65c4b972cf90aaef93bdea666f",
+        "metadata": "sha256:00f18c390b875f3656615b009110e98c5d788962feff12572edf08573f9b1a37"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/premium-animation",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "prototype": {
+      "hashes": {
+        "payload": "sha256:dcd5bf4339d2439fc596f1e9dfd4af94144e2ef35cff0cd66285d077048b0098",
+        "metadata": "sha256:5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/prototype",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "qa-browser-review": {
+      "hashes": {
+        "payload": "sha256:d14898a3177a62ccfa9a30445a6181f8d3750ce31e77bfb2d35cb140d1ae46e4",
+        "metadata": "sha256:e8341c19f97d08fb53620cf336dcbf8aacf1f9ba09c11c1d1bbbd35bf97b94ae"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/qa-browser-review",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "research": {
+      "hashes": {
+        "payload": "sha256:a81f1035c8ecd91cd19733266268242081ff22b898b1d07ea0556c1de407a132",
+        "metadata": "sha256:9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/research",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "resolving-merge-conflicts": {
+      "hashes": {
+        "payload": "sha256:836b7ee59009133623e842a91eaa99d91523a25900a145f2949a4de9dd1d825b",
+        "metadata": "sha256:a1f4f96838f2ed6282eb28abbbf99029cb8fadce552baf53da90a025b8bffddf"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/resolving-merge-conflicts",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "review": {
+      "hashes": {
+        "payload": "sha256:c452ee65d642842e08ce7a980ab66f3d6eb9f3f41c253e2d9b902dd82b084d68",
+        "metadata": "sha256:8f0c6cb81745513fa016c80fc925b289ffea220bd73051a6f8e98895726e28bd"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/review",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "review-architecture-reuse": {
+      "hashes": {
+        "payload": "sha256:9fea5e3c44306a9fbef6c11cc4648941cedd2c4be2b038e79e43fcede82391bf",
+        "metadata": "sha256:b595cac739c2341f07e6a487c6c778069c8e74e4ec9d93ae83c6cfd51802bec3"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/review-architecture-reuse",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "review-delivery-readiness": {
+      "hashes": {
+        "payload": "sha256:5eaba06d812409db981cbbd3b79f76bfd75f425f49017c9b4799526b2205bdcc",
+        "metadata": "sha256:e68cb10343eb289df7dacf844f688101757b523f197ada5cc8432b7d1810b80b"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/review-delivery-readiness",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "review-styling": {
+      "hashes": {
+        "payload": "sha256:e2df7a38661fdca63866ab10bf39d9f3ad615bbce40e67ce77a9a5ca3c0d410f",
+        "metadata": "sha256:0b8808bfdb6f0ad9ede78a93df8f698f98d15ebcf80d188210c18121b687ee33"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/review-styling",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "review-test-quality": {
+      "hashes": {
+        "payload": "sha256:80baeea8f73e0d4198aff1cd86fbc7e328073794ac7a52c1e715fc0ace32cc06",
+        "metadata": "sha256:a6e6c67fc0608359ba241876fcd97dcecaba35791914a2a1008bffca040a6991"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/review-test-quality",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "section-visual-contract-loop": {
+      "hashes": {
+        "payload": "sha256:976a2a8b42cb132b726370eb5a5cdda5c0d440e74b30eaf9e786e8ecc8286b7c",
+        "metadata": "sha256:6bd84dd760e3a3e62565d1b8a8899ef9ccd2c8fa87ee875e8222f054426bbf44"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/section-visual-contract-loop",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "shaped-backdrop-blur": {
+      "hashes": {
+        "payload": "sha256:c3cecd0d30b46d155ab869be9372f1541564041842933261d2aa84c91b40166b",
+        "metadata": "sha256:79fa8895b8a589c69c59a85dda02117861abd5731824459dbbb1a8ac88104300"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/shaped-backdrop-blur",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "simplifying-code": {
+      "hashes": {
+        "payload": "sha256:01d631b15505fb3b5fc9ec165f1df5b7e5d0469762bf563095a4550fa339879c",
+        "metadata": null
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/simplifying-code",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "tailwind-design-system": {
+      "hashes": {
+        "payload": "sha256:7b25922536c089b3f408dc61a7613be633a57c32c0b564cceed6fe49768784e7",
+        "metadata": null
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/tailwind-design-system",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "tdd": {
+      "hashes": {
+        "payload": "sha256:3c916dcac5f708bf26e245b796113feda7c47b653ed54e49c9ac75c8a374cc44",
+        "metadata": "sha256:ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/tdd",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "to-spec": {
+      "hashes": {
+        "payload": "sha256:f94673c631bac79df8743fe930b7b1b466410780289e11ebdb5db849677da99a",
+        "metadata": "sha256:1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/to-spec",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "to-tickets": {
+      "hashes": {
+        "payload": "sha256:f347a85d353268a24af1aed4b29df1a3448a954a14e0add47bf80a36df0c2685",
+        "metadata": "sha256:21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/to-tickets",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "triage": {
+      "hashes": {
+        "payload": "sha256:a89df739f66396ec4b23611816b096723923a7a8646bec7c3b5ef1b9456e6562",
+        "metadata": "sha256:2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/triage",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "vercel-composition-patterns": {
+      "hashes": {
+        "payload": "sha256:7a4edd3a6b4fefc179b270cdaf41a85990d77e5e41a2bf0cb762d2125be6ae9a",
+        "metadata": null
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/vercel-composition-patterns",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "vercel-react-best-practices": {
+      "hashes": {
+        "payload": "sha256:dab83be62c463ff9c699a029cc53a723f15dbf7ed9ff171d1106f5f08eac4e81",
+        "metadata": null
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/vercel-react-best-practices",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "wayfinder": {
+      "hashes": {
+        "payload": "sha256:6d05d34dc51bc76b2af1347c6db267b78a047f338f3991b32470d908a8683e66",
+        "metadata": "sha256:88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/wayfinder",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "web-design-guidelines": {
+      "hashes": {
+        "payload": "sha256:43dd4bccf0d365a2817fb47d7c71ff2297a71495d0ec302a33997adcc5201dba",
+        "metadata": null
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/web-design-guidelines",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "web-design-reviewer": {
+      "hashes": {
+        "payload": "sha256:61d5caf2e5e6bae5b75f226ee64801916d0503359faae76feceb4d39063efa78",
+        "metadata": "sha256:eeb62bf9c0847f0f03e7884dbd8024c6d1c46b46406ef610be045ac1a5450489"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/web-design-reviewer",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "wizard": {
+      "hashes": {
+        "payload": "sha256:49e79ca80b3f356ca06f643a0a08f9fa83dbe09c28feeabe01a79eb40512bd2c",
+        "metadata": "sha256:98f44d682d58e262f160dc59a8befc365e0aa65820dd0261864af26aa8e59d83"
+      },
+      "source": {
+        "id": "portfolio-skill-snapshot",
+        "path": ".agents/skills/wizard",
+        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    }
+  }
+}

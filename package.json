@@ -10,8 +10,9 @@
     "format:check": "prettier --check app src scripts docs *.md *.json *.mjs *.ts",
     "lint": "eslint app src scripts --max-warnings=0",
     "test:architecture": "CHOKIDAR_USEPOLLING=1 steiger --fail-on-warnings src",
-    "check:project": "npm run format:check && npm run lint && npm run test:architecture && npm run typecheck",
-    "check": "npm run check:project && npm run build"
+    "check:project": "npm run format:check && npm run lint && npm run test:architecture && npm run typecheck && npm run skills:verify",
+    "check": "npm run check:project && npm run build",
+    "skills:verify": "skillsx verify"
   },
   "dependencies": {
     "next": "16.3.6",
@@ -21,7 +22,8 @@
     "server-only": "0.0.1"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@feature-sliced/steiger-plugin": "^0.6.0",
+    "@gertyhiler/skillsx": "0.2.2",
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
@@ -30,6 +32,6 @@
     "eslint-plugin-jsx-a11y": "6.10.2",
     "prettier": "^3.9.5",
     "steiger": "^0.5.13",
-    "@feature-sliced/steiger-plugin": "^0.6.0"
+    "typescript": "^5"
   }
 }

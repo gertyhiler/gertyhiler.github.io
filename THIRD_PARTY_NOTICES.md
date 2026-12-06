@@ -1,6 +1,6 @@
 # Third-party skill notices
 
-Copied skill sources and paths are recorded in `skills-lock.json`. Their original
+Copied skill sources and paths are recorded in [the provenance archive](docs/third-party/skills-provenance.json). Their original
 licenses remain applicable; this project does not relicense them.
 
 - MIT upstream license texts and upstream README license declarations are retained
