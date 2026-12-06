@@ -1,11 +1,34 @@
 {
   "version": 1,
-  "categories": {},
+  "categories": {
+    "external": {
+      "description": "External reusable engineering skills"
+    },
+    "processes": {
+      "description": "Shared engineering workflows"
+    },
+    "reviews": {
+      "description": "Optional review directions"
+    },
+    "compatibility": {
+      "description": "Compatibility checks"
+    }
+  },
   "sources": {
     "portfolio-skill-snapshot": {
       "type": "git",
       "url": "https://github.com/gertyhiler/gertyhiler.github.io.git",
       "ref": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+    },
+    "matt-pocock": {
+      "type": "git",
+      "url": "https://github.com/mattpocock/skills.git",
+      "ref": "refs/heads/main"
+    },
+    "andrew-skills": {
+      "type": "git",
+      "url": "https://github.com/gertyhiler/skills.git",
+      "ref": "refs/heads/main"
     }
   },
   "agents": {
@@ -33,17 +56,6 @@
       "source": {
         "id": "portfolio-skill-snapshot",
         "path": ".agents/skills/ask-matt",
-        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
-      }
-    },
-    "code-review": {
-      "hashes": {
-        "payload": "sha256:7a69804beeda2edbf0cebb788a49571ca6c49cdb3c9d1e4d700c331ed8ee9992",
-        "metadata": "sha256:8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352"
-      },
-      "source": {
-        "id": "portfolio-skill-snapshot",
-        "path": ".agents/skills/code-review",
         "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
       }
     },
@@ -329,17 +341,6 @@
         "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
       }
     },
-    "review": {
-      "hashes": {
-        "payload": "sha256:c452ee65d642842e08ce7a980ab66f3d6eb9f3f41c253e2d9b902dd82b084d68",
-        "metadata": "sha256:8f0c6cb81745513fa016c80fc925b289ffea220bd73051a6f8e98895726e28bd"
-      },
-      "source": {
-        "id": "portfolio-skill-snapshot",
-        "path": ".agents/skills/review",
-        "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
-      }
-    },
     "review-architecture-reuse": {
       "hashes": {
         "payload": "sha256:9fea5e3c44306a9fbef6c11cc4648941cedd2c4be2b038e79e43fcede82391bf",
@@ -536,6 +537,340 @@
         "id": "portfolio-skill-snapshot",
         "path": ".agents/skills/wizard",
         "revision": "cf91e4b3abd098b5eb431f67c3481b8a945f57bd"
+      }
+    },
+    "code-review": {
+      "source": {
+        "id": "matt-pocock",
+        "path": "skills/engineering/code-review",
+        "revision": "6f7f7831a625f040a8e06a0e7954826b87ce775a"
+      },
+      "hashes": {
+        "payload": "sha256:287073c3193749876587f2b04063c7de816323cab1122c8ad84ecd5583eaeb74",
+        "metadata": "sha256:8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352"
+      }
+    },
+    "review": {
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/review",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:60cad493265177c6be1245d3517cb3f6cbdd78d3e5c6bebc62ce122db14eb7b9",
+        "metadata": "sha256:3a8c1e5f8427ac7d596945202879ba9d9477dcf4431267b04a089a3e5f512c24"
+      }
+    },
+    "domain-modeling": {
+      "categoryId": "external",
+      "source": {
+        "id": "matt-pocock",
+        "path": "skills/engineering/domain-modeling",
+        "revision": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+      },
+      "hashes": {
+        "payload": "sha256:b753bd7880c6dc68a9e67577fdb4d90b88d88df08b2ce915b0171fb9e4d1daf9",
+        "metadata": "sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+      }
+    },
+    "grill-me": {
+      "categoryId": "external",
+      "source": {
+        "id": "matt-pocock",
+        "path": "skills/productivity/grill-me",
+        "revision": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+      },
+      "hashes": {
+        "payload": "sha256:6cbbb2efea341581c027852f4adbaf36d5498139ff7c1c5f9c0dfe281b8668f8",
+        "metadata": "sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b"
+      }
+    },
+    "handoff": {
+      "categoryId": "external",
+      "source": {
+        "id": "matt-pocock",
+        "path": "skills/productivity/handoff",
+        "revision": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+      },
+      "hashes": {
+        "payload": "sha256:c5efee9a47e95166bd493898c3a0ae8a380c3bbf1bc10fea5145636cc914f11a",
+        "metadata": "sha256:5c479fd562c691851690e8b18c8501045bef0943c10743d636b2fae26add1d28"
+      }
+    },
+    "migrate-to-shoehorn": {
+      "categoryId": "external",
+      "source": {
+        "id": "matt-pocock",
+        "path": "skills/misc/migrate-to-shoehorn",
+        "revision": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+      },
+      "hashes": {
+        "payload": "sha256:d48b60a4c0047011df22ab428c4eceb076225a41d0297003a4f3524d99a72e50",
+        "metadata": "sha256:395c2db852e66a199f1cd07f7ed92d66cb6f0787460c5475926f1a5e778b699d"
+      }
+    },
+    "setup-matt-pocock-skills": {
+      "categoryId": "external",
+      "source": {
+        "id": "matt-pocock",
+        "path": "skills/engineering/setup-matt-pocock-skills",
+        "revision": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+      },
+      "hashes": {
+        "payload": "sha256:853250b5c9566ef306dbd39b10cb3dbd10a7c6524c9cf94abbb5f17848a3b79a",
+        "metadata": "sha256:9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939"
+      }
+    },
+    "setup-pre-commit": {
+      "categoryId": "external",
+      "source": {
+        "id": "matt-pocock",
+        "path": "skills/misc/setup-pre-commit",
+        "revision": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+      },
+      "hashes": {
+        "payload": "sha256:8bd0b4a1548218a1ab2d2c812b870aba27fdfd9878b42f817522aacd8e222649",
+        "metadata": "sha256:acf41db398c5c43afe504008bb7d615a97b6498b0f1f6c5b2395254c0bfb57d1"
+      }
+    },
+    "to-questionnaire": {
+      "categoryId": "external",
+      "source": {
+        "id": "matt-pocock",
+        "path": "skills/productivity/to-questionnaire",
+        "revision": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+      },
+      "hashes": {
+        "payload": "sha256:732ba3775fd6564855303b6b5db805862d90d9958b0d925dbe8f0cc8c7bc006c",
+        "metadata": "sha256:9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2"
+      }
+    },
+    "wait-what": {
+      "categoryId": "external",
+      "source": {
+        "id": "matt-pocock",
+        "path": "skills/productivity/wait-what",
+        "revision": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+      },
+      "hashes": {
+        "payload": "sha256:b031df723fdbe739310b7d65b432fc817b058ccc113347dd45403212f642f291",
+        "metadata": "sha256:b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999"
+      }
+    },
+    "writing-for-agents": {
+      "categoryId": "external",
+      "source": {
+        "id": "matt-pocock",
+        "path": "skills/productivity/writing-for-agents",
+        "revision": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+      },
+      "hashes": {
+        "payload": "sha256:6bc117742769db6487ba862c543151cf6808570ac7fbae436fcc855b8df10e9e",
+        "metadata": "sha256:eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b"
+      }
+    },
+    "check-release": {
+      "categoryId": "processes",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/check-release",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:f85df39d130197c4719fb9afb3871fbcb20e2f66c5374c5a2d647c035b0d5e6d",
+        "metadata": null
+      }
+    },
+    "clean-worktrees": {
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/clean-worktrees",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:79aaeddc0aff08d0c0b5da4a087c87a54fc39939578ccacfdce277fd4bfe4c88",
+        "metadata": "sha256:a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94"
+      },
+      "categoryId": "processes"
+    },
+    "review-compatibility": {
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/review-compatibility",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:052c36e41248b3105dbfdbb1ef150a330964670b480a9bd9be4419f180148198",
+        "metadata": null
+      },
+      "categoryId": "compatibility"
+    },
+    "verify-changes": {
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/verify-changes",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:0753fb51ab15f5a82df9de12f492fd7623df286461f7367f2e6e212182a2ec03",
+        "metadata": null
+      },
+      "categoryId": "processes"
+    },
+    "commit": {
+      "categoryId": "processes",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/commit",
+        "revision": "3981734e2c9377a9a25e3ee51df74252e3e4675c"
+      },
+      "hashes": {
+        "payload": "sha256:608d60ec6bbe906d60fe9ebf17299fc8ca4393e4fcdec22fd034e5fbdbbaa77b",
+        "metadata": "sha256:3971271b046629c31588dbf0b9f87e22c9b860c8c2f269c401b6395717ccd8aa"
+      }
+    },
+    "debug": {
+      "categoryId": "processes",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/debug",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:a5a972e8e3807901f6178b7f87e6563382ee6cf33359a8098ee57799f311d305",
+        "metadata": null
+      }
+    },
+    "deliver-to": {
+      "categoryId": "processes",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/deliver-to",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:394ca976cffc27446c18548b4337db8c82e5ff93a9c55d0c14b4342ff024cd94",
+        "metadata": null
+      }
+    },
+    "design-tests": {
+      "categoryId": "processes",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/design-tests",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:b9e605e76db7960e2c170eee4cb37a4e8e90544c49af03d91acafb86b23cf94c",
+        "metadata": null
+      }
+    },
+    "investigate": {
+      "categoryId": "processes",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/investigate",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:7857241476c9ff1a3e5691fa4f9fc7e4b708e1eed5617a5e26f6a5e028ee2331",
+        "metadata": null
+      }
+    },
+    "organize-code": {
+      "categoryId": "processes",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/organize-code",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:7bdd9ddfdda6b33e6291a4e91ed6319ff386e3733a45ea011cfa90d893341eb9",
+        "metadata": null
+      }
+    },
+    "review-delivery": {
+      "categoryId": "reviews",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/review-delivery",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:d32fba10ffbe7b4ebc35330a951674aa1d61074b69d658b5d533eb9e95d060da",
+        "metadata": null
+      }
+    },
+    "review-docs": {
+      "categoryId": "reviews",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/review-docs",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:ef9c4f7b95e242b593f244715a043d8c45c312b3adfafbf6d76ce3ac3ce5590d",
+        "metadata": "sha256:c4a24ea17a4c692cd57f0f73e0bd19c4a39bdc631342037bf0944d7d8cd2abfa"
+      }
+    },
+    "review-tests": {
+      "categoryId": "reviews",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/review-tests",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:d29a9f0907a191e4c6589fcc46c2652a88b61277e17b354555bd88481bad8594",
+        "metadata": null
+      }
+    },
+    "setup-workflows": {
+      "categoryId": "processes",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/setup-workflows",
+        "revision": "3981734e2c9377a9a25e3ee51df74252e3e4675c"
+      },
+      "hashes": {
+        "payload": "sha256:d0da3a6315bbae59652cba4a7f604b16b080caf58effd6aa8d5a74f4412dac05",
+        "metadata": "sha256:8694d1d7edffea315c8c05a9085ef5671e8b21f367b9df4b7f878d1670e31204"
+      }
+    },
+    "review-accessibility": {
+      "categoryId": "reviews",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/review-accessibility",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:34ce5100619302bdad83e2950fba660b25d97ac08483f0fa0297485f210f4603",
+        "metadata": "sha256:cbb78eb54ac958ca084674415ed7af721357231b00598a0c562ae0ff6fae812e"
+      }
+    },
+    "review-design": {
+      "categoryId": "reviews",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/review-design",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:c805045b0b3995c717ce9c15a5d56ec10e7453ae15f0e69c2a61a88e501bc49c",
+        "metadata": "sha256:a36431a9356fd8fabb7dfa88bf5f9918105955515db79be8bb944dc617e0aa9b"
+      }
+    },
+    "review-seo": {
+      "categoryId": "reviews",
+      "source": {
+        "id": "andrew-skills",
+        "path": "skills/review-seo",
+        "revision": "1a0b15b07ba66fbc4a580898ecfb6ce2ce388494"
+      },
+      "hashes": {
+        "payload": "sha256:4e349a81499c554e11e9fa3141d6ea0ecc265370200e3509999d97391106cc52",
+        "metadata": "sha256:9ab372ff2bf8a03a19de5966a838732c49efc816edf340031592d411dceabf8d"
       }
     }
   }

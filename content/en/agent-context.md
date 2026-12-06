@@ -6,7 +6,7 @@ When I bring a coding agent into a project, I first look at how the team runs th
 
 The root `AGENTS.md` explains the project's boundaries and points to its documentation, commands, and working rules. The `.agents/` directory holds agent instructions, skills, and scripts. Stack commands, environments, and decisions live with the project. Reusable procedures can live in skills, with their sources and versions recorded using [SkillsX](https://github.com/gertyhiler/skillsx).
 
-I document worktree setup alongside the code. A fresh checkout should tell you how to install dependencies and what local configuration is needed to repeat the checks.
+I document worktree setup alongside the code. A fresh checkout should tell you how to install dependencies and what local configuration is needed to repeat the checks. In this portfolio, `make worktree-setup` installs from the checkout’s own lockfile, and `make doctor` diagnoses its readiness.
 
 ## Give people and agents the same commands
 
@@ -21,4 +21,4 @@ Repository audit → rules and commands → implementation
                  → checks → review → release decision
 ```
 
-Before implementation, I describe the intended behavior and how to verify it. Afterwards, I record what passed, what remains open, and whether the change reached the live environment. Release approval follows the project's own rules. Start with the [audit checklist](https://github.com/gertyhiler/project-harness/blob/main/audit.md) and adopt the parts your repository needs.
+Before implementation, I describe the intended behavior and how to verify it. Afterwards, I record what passed, what remains open, and whether the change reached the live environment. On this portfolio, I review the final diff myself and use the green pull request checks before merging. GitHub Pages publishes the result, then I check the affected public pages. Start with the [audit checklist](https://github.com/gertyhiler/project-harness/blob/main/audit.md) and adopt the parts your repository needs.

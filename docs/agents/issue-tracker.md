@@ -1,7 +1,28 @@
 # Issue tracker
 
-The repository is `gertyhiler/gertyhiler.github.io`; GitHub Issues is the tracker. No GitHub Project is configured. When no issue is assigned, the current user request is the task contract. Do not create fake issue references or copy Logistics organization/repository/Project IDs.
+GitHub Issues in `gertyhiler/gertyhiler.github.io` owns tracked work. The
+current user request is the task contract when no issue is assigned.
+Use `gh issue view <number> --json number,title,body,labels,comments` to read an
+issue and `gh issue list --state open` to look for related work. Verify the
+target with `gh repo view --json nameWithOwner` before writing.
 
-Use GitHub Issues directly via `gh` or an available connector. Search before creating; record objective, scope, acceptance and verification. Use one Issue for small work and the planning skills only when useful. GitHub Project columns represent delivery stage; triage labels represent current need. Keep supporting drafts under ignored `.agents/work/`.
+## Publish or fetch a ticket
 
-Commits, pushes, comments, issue closure and deployment follow the user's authorization. Installation of a skill does not authorize external writes. No alternate task database, sync daemon or time tracker is required.
+Publishing to the tracker means opening a GitHub issue within the user's
+authorization. Search first and record the objective, scope, acceptance criteria,
+and verification. Use one issue for small work and linked issues when there
+are separately actionable parts. Use the GitHub dependency relation for a real
+blocker. Store interim drafts under `.agents/work/`.
+
+Apply the [triage labels](triage-labels.md) after reading the live issue. Use
+GitHub PRs for delivery. **PRs as a request surface: no.** Merge, publication,
+and issue closure follow the [delivery workflow](../workflows/change-delivery.md)
+and the user's authorization.
+
+## Wayfinding operations
+
+Store the map and its decisions in a GitHub issue. Link separate tasks as
+sub-issues and use GitHub's blocked-by relation for dependencies. The frontier
+is the first open, unassigned child with no open blockers in map order. Claim
+or close a child only within the task's tracker authorization. For a small
+change, use its GitHub issue or the current user request directly.

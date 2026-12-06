@@ -14,6 +14,39 @@ Styling difference: preserve this accepted design using scoped CSS Modules, docu
 
 ## SkillsX registry
 
-The [registry](../../.agents/skills.registry.json) is the operational record for the installed set. The legacy source records predate SkillsX and lack Git commit IDs. The 46 copied packages use the public portfolio Git snapshot at `cf91e4b3abd098b5eb431f67c3481b8a945f57bd` as their reproducible source. The archived provenance links each package to its upstream. The three `portfolio-*` adapters are registered as project-authored.
+The [registry](../../.agents/skills.registry.json) tracks the current 75
+packages. Codex uses the canonical tree directly. Existing flat paths remain
+valid alongside the categorized additions. The three `portfolio-*` adapters
+are registered as project-authored.
 
-Run `make setup` to install the lockfile-pinned CLI, then `npm run skills:verify` to check the registry against the tracked files. This check also runs in `make check`. Use `npm exec -- skillsx record <name>` after intentionally editing a project adapter. To switch a copied package to a newer upstream version, select and review an exact upstream revision before changing the registry and payload. Git preserves managed skill bytes across checkouts.
+The [original source records](../third-party/skills-provenance.json) predate
+SkillsX and lack upstream Git commit IDs. Existing copied packages use the
+public portfolio Git snapshot at `cf91e4b3abd098b5eb431f67c3481b8a945f57bd`.
+The current `review` package comes from the Harness source and declares an
+exact dependency on Matt Pocock's `code-review`. The two prior payloads remain
+available in the archived snapshot. The other 47 previously installed
+packages retain their bytes and paths.
+
+The installed set covers the 40 applicable base skill IDs. The Claude Code
+guardrails apply when that runtime is used. The three scenario review packages
+for accessibility, design, and SEO are available when a change needs them.
+The registry pins added packages to their actual Git revisions. The
+`review-compatibility` dependency uses the same main-branch revision as
+`check-release` and `deliver-to`. Its package tree matches the named Harness
+branch exactly.
+
+Run `make setup` to install the lockfile-pinned CLI, then
+`npm run skills:verify` to verify registered packages. For the documentation
+contracts, run this analyzer from the repository root:
+
+```sh
+python3 .agents/skills/processes/setup-workflows/scripts/audit.py --root .
+```
+
+The audit checks exact paths and anchors. The
+[issue tracker](issue-tracker.md), [triage mapping](triage-labels.md), and
+[domain notes](domain.md) are the project inputs for Matt's setup conventions.
+
+Use `npm exec -- skillsx record <name>` after intentionally editing a project
+adapter. For an external update, verify the selected upstream revision and the
+dependent packages before accepting the diff.

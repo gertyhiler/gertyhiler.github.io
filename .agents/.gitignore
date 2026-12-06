@@ -1,0 +1,11 @@
+!/local/
+/local/*
+!/local/README.md
+!/tmp/
+/tmp/*
+!/tmp/README.md
+!/work/
+/work/*
+!/work/README.md
+/.skillsx-transaction/
+/node_modules/

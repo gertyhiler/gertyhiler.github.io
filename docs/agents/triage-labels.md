@@ -1,5 +1,16 @@
 # Triage labels
 
-No labels or Project have been created for this local project. When GitHub tracking is connected, use the installed `triage` skill's canonical state machine and labels, interpreted through `github-matt-workflow`. Do not invent a second label lifecycle or copy a client's Project IDs.
+The installed `triage` skill uses the default role-to-label mapping.
 
-A Project column is the work stage; a triage label is what the task currently needs. A local build alone does not mean deployed or accepted. Read the actual Issue before changing labels, and read back any authorized mutation.
+| Role              | GitHub label      | Meaning                                 |
+| ----------------- | ----------------- | --------------------------------------- |
+| Maintainer triage | `needs-triage`    | Maintainer needs to evaluate the issue  |
+| Reporter input    | `needs-info`      | Waiting for reporter information        |
+| Agent handoff     | `ready-for-agent` | Ready for an agent to implement         |
+| Human handoff     | `ready-for-human` | Ready for a person to implement         |
+| Declined          | `wontfix`         | Maintainer declined to pursue the issue |
+
+Use `bug` and `enhancement` for the categories. The repository currently has
+these categories and `wontfix`. Live triage with the remaining states needs
+their corresponding labels to be created in an authorized tracker change.
+Check the live labels and issue state before applying a transition.

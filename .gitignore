@@ -4,11 +4,4 @@ out/
 *.tsbuildinfo
 .env*
 
-.agents/local/*
-!.agents/local/.gitkeep
-.agents/tmp/*
-!.agents/tmp/.gitkeep
-.agents/work/*
-!.agents/work/.gitkeep
-
 .DS_Store
