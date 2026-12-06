@@ -48,7 +48,7 @@ autonomous behavioral test suite exists yet. A green run is not browser acceptan
 ## Engineering entrypoints
 
 - [Agent instructions](AGENTS.md) and [.agents workflow](.agents/AGENTS.md).
-- [Project map](docs/agents/project-map.md).
+- [Project map](docs/agents/project-map.md) and [change delivery workflow](docs/workflows/change-delivery.md).
 - [Architecture](docs/code/architecture.md) and [module taxonomy](docs/code/module-taxonomy.md).
 - [Design contract](DESIGN.md) and [quality gates](docs/engineering/quality-gates.md).
 - [Skill provenance and adaptation](docs/agents/skill-port.md).
@@ -57,4 +57,4 @@ Root `app/` wires Next.js to `src/pages`. Product code uses `pages -> widgets ->
 
 ## Status
 
-Local application and engineering structure. The repository is `gertyhiler/gertyhiler.github.io`. GitHub Pages publishes through Actions; run and deployment results are visible in the repository Actions tab. The previous HTML portfolio is preserved in `archive/portfolio-before-next-2026-09-28`. The workflow article remains a draft. Skill provenance and upstream licenses are documented in `THIRD_PARTY_NOTICES.md`. No client assets or infrastructure were copied.
+Local application and engineering structure. The repository is `gertyhiler/gertyhiler.github.io`. GitHub Pages publishes through Actions; run and deployment results are visible in the repository Actions tab. The previous HTML portfolio is preserved in `archive/portfolio-before-next-2026-09-28`. The [Project Harness article](https://gertyhiler.github.io/en/writing/agent-context/) explains the approach using this repository. Skill provenance and upstream licenses are documented in `THIRD_PARTY_NOTICES.md`. No client assets or infrastructure were copied.

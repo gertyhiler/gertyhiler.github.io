@@ -25,8 +25,10 @@ Use `make help` as the common repository interface. Base command semantics are f
 
 ## Work and verification
 
+Follow the [change delivery workflow](docs/workflows/change-delivery.md) for publishable changes and its [agent instructions](docs/agents/workflows/change-delivery.md) for Draft PR evidence and release approval.
+
 Preserve unrelated changes. Skills never grant commit, push, tracker mutation, deployment, or publication permission. Use the currently authorized scope; do not ask again for routine implementation steps.
 
-Use `portfolio-test-policy` for testing decisions and `portfolio-ui-styling` for UI work. `npm run check:project` checks formatting, ESLint taxonomy, FSD boundaries, and types; `npm run build` proves static export only. Use `portfolio-browser-review` for visible changes. Review is optional and proportionate, not a repeated gate. Keep logs, screenshots, and temporary plans under ignored `.agents/work/`.
+Use `portfolio-test-policy` for testing decisions and `portfolio-ui-styling` for UI work. `npm run check:project` checks formatting, ESLint taxonomy, FSD boundaries, and types; `npm run build` proves static export only. Use `portfolio-browser-review` for visible changes. Keep logs, screenshots, and temporary plans under ignored `.agents/work/`.
 
 Read matching installed Next.js guides in `node_modules/next/dist/docs/` before changing framework behavior. Keep routes compatible with static export and a deployment base path. Report local checks, browser evidence, deployment, and owner acceptance separately.

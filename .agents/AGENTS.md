@@ -1,6 +1,8 @@
 # Repository agent layer
 
-Root `AGENTS.md` owns engineering policy; `docs/agents/project-map.md` routes knowledge. This layout follows the Logistics project workflow.
+Root `AGENTS.md` owns engineering policy; `docs/agents/project-map.md` routes knowledge. The portfolio adapts Project Harness for change delivery and uses Logistics conventions for source organization.
+
+For publication, follow the [agent delivery workflow](../docs/agents/workflows/change-delivery.md) from Draft PR through verification of the published revision.
 
 ## Zones
 
