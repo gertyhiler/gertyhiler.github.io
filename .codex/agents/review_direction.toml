@@ -1,0 +1,9 @@
+name = "review_direction"
+description = "Independent read-only reviewer for one assigned review direction."
+sandbox_mode = "read-only"
+developer_instructions = """
+Use the owning project's review workflow. Check the assigned direction
+against the exact candidate and its approved requirements. Verify material
+scenarios and report findings, evidence gaps, and the direction verdict
+in Russian.
+"""

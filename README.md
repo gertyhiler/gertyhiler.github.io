@@ -4,7 +4,7 @@ A Next.js static portfolio with EN/RU, Markdown content and an explicit FSD/agen
 
 ## Run
 
-Requires GNU Make, Git, Node.js 24+ and npm. Python 3 is needed only for static preview. No env file or background infrastructure is required.
+Requires GNU Make, Git, Node.js 24+, npm and Python 3. The site runs without an env file or background infrastructure.
 
 ```sh
 make help
@@ -12,13 +12,13 @@ make setup
 make dev
 # http://127.0.0.1:3000/ru/
 # Ctrl-C stops development.
-make check
+make verify
 make build
 make preview
 # http://127.0.0.1:4317/ru/ — Ctrl-C stops preview.
 ```
 
-[Unix runbook contract v1.1](docs/runbooks/command-contract.md) defines the common command interface. `make verify` runs check then test, without a build. There is no autonomous behavioral test suite yet: `make test` and therefore `make verify` explicitly fail with that explanation. Use `make check` and `make build` for the currently available validation.
+The [command contract](docs/runbooks/command-contract.md) defines the common interface. Use `make worktree-setup` in an existing linked worktree and `make doctor` to check readiness. `make verify` runs static checks and the Git-gate fixture suite. `make build` produces the export separately.
 
 `BASE_PATH=/repository-name make build` targets a project subpath; omit it for root/custom-domain hosting. The export requires no Next.js server. Root defaults to English with a no-JavaScript locale fallback.
 
@@ -40,16 +40,15 @@ URLs, user-site URLs and custom domains. Configure a custom domain in Pages
 settings and DNS, then rerun the workflow: the base path is baked into the build.
 PR builds use `/preview` to exercise subpath hosting without a Pages API call.
 
-Local preflight: `make deployment-validate`, `make check`, then `make build`.
-The YAML check covers syntax and formatting, not GitHub runtime behavior.
-CI uses the available project checks and build, not `make verify`, because no
-autonomous behavioral test suite exists yet. A green run is not browser acceptance.
+Local preflight: `make deployment-validate`, `make verify`, then `make build`.
+Read the final diff and use the green PR run before merging. For visible changes,
+inspect the static export in a browser. After a merge, verify the Pages run and affected public routes.
 
 ## Engineering entrypoints
 
 - [Agent instructions](AGENTS.md) and [.agents workflow](.agents/AGENTS.md).
-- [Project map](docs/agents/project-map.md).
-- [Architecture](docs/code/architecture.md) and [module taxonomy](docs/code/module-taxonomy.md).
+- [Project map](docs/agents/project-map.md) and [change delivery workflow](docs/workflows/change-delivery.md).
+- [Architecture](docs/ARCHITECTURE.md), [coding standards](docs/CODING_STANDARDS.md) and [testing](docs/TESTING.md).
 - [Design contract](DESIGN.md) and [quality gates](docs/engineering/quality-gates.md).
 - [Skill provenance and adaptation](docs/agents/skill-port.md).
 
@@ -57,4 +56,4 @@ Root `app/` wires Next.js to `src/pages`. Product code uses `pages -> widgets ->
 
 ## Status
 
-Local application and engineering structure. The repository is `gertyhiler/gertyhiler.github.io`. GitHub Pages publishes through Actions; run and deployment results are visible in the repository Actions tab. The previous HTML portfolio is preserved in `archive/portfolio-before-next-2026-09-28`. The workflow article remains a draft. Skill provenance and upstream licenses are documented in `THIRD_PARTY_NOTICES.md`. No client assets or infrastructure were copied.
+Local application and engineering structure. The repository is `gertyhiler/gertyhiler.github.io`. GitHub Pages publishes through Actions; run and deployment results are visible in the repository Actions tab. The previous HTML portfolio is preserved in `archive/portfolio-before-next-2026-09-28`. The [Project Harness article](https://gertyhiler.github.io/en/writing/agent-context/) explains the approach using this repository. Skill provenance and upstream licenses are documented in `THIRD_PARTY_NOTICES.md`. No client assets or infrastructure were copied.

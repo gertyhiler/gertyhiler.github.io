@@ -33,8 +33,8 @@ jobs:
         run: make setup
       - name: Validate workflow syntax and formatting
         run: make deployment-validate
-      - name: Check project
-        run: make check
+      - name: Verify project
+        run: make verify
       - name: Read Pages configuration
         if: github.event_name != 'pull_request'
         id: pages

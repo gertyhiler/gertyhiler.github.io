@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "dependencies": [
+    {
+      "path": "skills/clean-worktrees"
+    },
+    {
+      "path": "skills/review-compatibility"
+    },
+    {
+      "path": "skills/verify-changes"
+    }
+  ]
+}

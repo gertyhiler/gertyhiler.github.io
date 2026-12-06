@@ -21,12 +21,28 @@ For every `src/` change load `feature-sliced-design` and `organize-module-code`.
 
 ## Runbook
 
-Use `make help` as the common repository interface. Base command semantics are fixed in `docs/runbooks/command-contract.md` (Unix v1.1). `make check` runs static checks; `make verify` runs check then test without build or deployment. An unsupported test suite must fail explicitly. Run `make build` separately for static export.
+Use `make help` and the [command contract](docs/runbooks/command-contract.md). Run `make setup` for a normal checkout or `make worktree-setup` in an existing linked worktree. Run `make verify` for static checks and tests, then `make build` separately for static export.
 
 ## Work and verification
 
+Follow the [change delivery workflow](docs/workflows/change-delivery.md) for publishable changes and its [agent instructions](docs/agents/workflows/change-delivery.md) for self-review, CI and Pages evidence. Run the project Git hooks before publishing a branch. If a required check cannot run, resolve the blocker before retrying.
+
 Preserve unrelated changes. Skills never grant commit, push, tracker mutation, deployment, or publication permission. Use the currently authorized scope; do not ask again for routine implementation steps.
 
-Use `portfolio-test-policy` for testing decisions and `portfolio-ui-styling` for UI work. `npm run check:project` checks formatting, ESLint taxonomy, FSD boundaries, and types; `npm run build` proves static export only. Use `portfolio-browser-review` for visible changes. Review is optional and proportionate, not a repeated gate. Keep logs, screenshots, and temporary plans under ignored `.agents/work/`.
+Use `portfolio-test-policy` for testing decisions and `portfolio-ui-styling` for UI work. `npm run check:project` checks formatting, ESLint taxonomy, FSD boundaries, and types; `npm run build` proves static export only. Use `portfolio-browser-review` for visible changes. Keep logs, screenshots, and temporary plans under ignored `.agents/work/`.
 
-Read matching installed Next.js guides in `node_modules/next/dist/docs/` before changing framework behavior. Keep routes compatible with static export and a deployment base path. Report local checks, browser evidence, deployment, and owner acceptance separately.
+Read matching installed Next.js guides in `node_modules/next/dist/docs/` before changing framework behavior. Keep routes compatible with static export and a deployment base path. Report local checks, browser evidence, CI and deployment separately.
+
+## Agent skills
+
+### Issue tracker
+
+Use [GitHub Issues](docs/agents/issue-tracker.md) for tracked work in this repository.
+
+### Triage labels
+
+Read [triage labels](docs/agents/triage-labels.md) before applying the triage flow.
+
+### Domain docs
+
+Read the [portfolio domain](docs/agents/domain.md) for content and publishing boundaries. See the [project map](docs/agents/project-map.md) for engineering standards. The [agent layer](.agents/AGENTS.md) links the checked-in skills and optional Codex roles.

@@ -1,8 +1,8 @@
 # Third-party skill notices
 
-Copied skill sources and paths are recorded in `skills-lock.json`. Their original
-licenses remain applicable; this project does not relicense them.
+Installed skill sources and pins are recorded in [the SkillsX registry](.agents/skills.registry.json). Historical sources and paths are recorded in [the provenance archive](docs/third-party/skills-provenance.json). Each package retains its original license.
 
+- Shared `gertyhiler/skills` packages use the [upstream MIT license](docs/third-party/gertyhiler--skills-LICENSE.txt).
 - MIT upstream license texts and upstream README license declarations are retained
   in `docs/third-party/`.
 - The Anthropic frontend-design package retains its own `LICENSE.txt` in

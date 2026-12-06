@@ -1,3 +1,34 @@
+---
+version: alpha
+name: Andrew's engineering portfolio
+description: Paper-white bilingual editorial portfolio with restrained green links.
+colors:
+  paper: "#ffffff"
+  ink: "#282b29"
+  muted: "#646b66"
+  line: "#e5e9e6"
+  primary: "#35644a"
+  wash: "#f4f7f5"
+typography:
+  body:
+    fontFamily: Arial, Helvetica, sans-serif
+  display:
+    fontFamily: Georgia, "Times New Roman", serif
+    fontWeight: 400
+    lineHeight: 1.2
+spacing:
+  shell-max: 840px
+  shell-desktop: 40px
+  shell-mobile: 24px
+  composition-breakpoint: 600px
+rounded:
+  focus: 2px
+  code-block: 3px
+omitted:
+  - section: components
+    reason: CSS Modules own component styles and states.
+---
+
 # Portfolio design contract
 
 Status: owner accepted the Paco-inspired visual direction. Preserve it during architecture work.
@@ -6,9 +37,9 @@ Status: owner accepted the Paco-inspired visual direction. Preserve it during ar
 
 The current approved local pages are the visual reference. Paco Coursey's site informed the restraint; no source code, fonts, or assets were copied. Logistics contributes engineering conventions, not its client design.
 
-## Tokens
+## Design tokens
 
-Canonical values live in `src/shared/styles/tokens.css`: white paper, graphite text, muted text, hairline borders, restrained green links, quiet code-block background. Typography uses Arial/Helvetica for body and Georgia for display with Cyrillic system fallbacks. Content shell is 840px including padding; desktop padding 40px, mobile 24px; composition breakpoint 600px.
+The values below mirror `src/shared/styles/tokens.css` and the existing typography and shell styles: white paper, graphite text, muted text, hairline borders, restrained green links, quiet code-block background. Typography uses Arial/Helvetica for body and Georgia for display with Cyrillic system fallbacks. Content shell is 840px including padding; desktop padding 40px, mobile 24px; composition breakpoint 600px.
 
 ## Ownership and styling
 
@@ -22,4 +53,4 @@ Keep readable natural-height text, keyboard focus, EN/RU labels, language-preser
 
 ## Verification
 
-Run project checks and build. Inspect real static pages at desktop and mobile widths, route transitions and language switching. An accepted screenshot is evidence; do not create or replace automated baselines to make a changed design appear correct.
+When updating these tokens, compare the YAML values with the implementation and run `npx @google/design.md@0.4.0 lint DESIGN.md`. Run project checks and build for visible changes. Inspect real static pages at desktop and mobile widths, route transitions and language switching. An accepted screenshot is evidence; do not create or replace automated baselines to make a changed design appear correct.
