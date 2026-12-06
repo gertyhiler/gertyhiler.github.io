@@ -15,7 +15,7 @@ export function Home({ locale }: { locale: Locale }) {
       <SelectedWork locale={locale} source={source} />
       <div className={styles.columns}>
         <PersonalProjects source={source} />
-        <WritingSummary locale={locale} source={source} />
+        <WritingSummary locale={locale} />
       </div>
       <AboutProfile locale={locale} source={source} />
     </SiteShell>

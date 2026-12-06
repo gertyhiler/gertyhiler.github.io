@@ -26,5 +26,19 @@
     "summary": "Roles, counterparty accreditation, documents, and integrations in one web application.",
     "kind": "work",
     "draft": false
+  },
+  "skillsx": {
+    "title": "SkillsX and reproducible agent skills",
+    "summary": "Track source revisions, file hashes, and agent destinations in one registry.",
+    "company": "",
+    "kind": "writing",
+    "draft": false
+  },
+  "link-router": {
+    "title": "Opening work links in the right Chrome profile",
+    "summary": "A macOS menu bar app with hostname rules and a routing preview.",
+    "company": "",
+    "kind": "writing",
+    "draft": false
   }
 }

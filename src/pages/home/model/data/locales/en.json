@@ -7,8 +7,6 @@
   "projects": "Projects and tools",
   "lan": "Share files and messages on a trusted local network.",
   "dotfiles": "My everyday tools, configured in the open.",
-  "noteDesc": "Repository instructions, shared commands, reproducible worktrees, and checks that support review.",
-  "noteMeta": "Engineering practice",
   "aboutText": "My background is in frontend development and information security education. These days I spend more time on backend systems, infrastructure, and the processes around shipping software.",
   "harness": "A practical guide to setting up coding agents in an existing repository.",
   "skillsx": "A Node.js CLI for installing and verifying agent skills from a versioned registry.",
