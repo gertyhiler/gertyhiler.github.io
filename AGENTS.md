@@ -35,6 +35,8 @@ Read matching installed Next.js guides in `node_modules/next/dist/docs/` before 
 
 ## Agent skills
 
+When the goal is clear and several decisions need agreement, use [lplan](.agents/skills/external/lplan/SKILL.md). Skip this step for simple fixes or work already approved.
+
 ### Issue tracker
 
 Use [GitHub Issues](docs/agents/issue-tracker.md) for tracked work in this repository.

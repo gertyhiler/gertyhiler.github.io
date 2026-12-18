@@ -1,13 +1,13 @@
 {
-  "intro": "Software engineer.",
-  "lead": "A frontend foundation. A wider view of software.",
-  "bio": "I build web applications and work across backend development, infrastructure, and delivery. My core stack is TypeScript, React, and Next.js.",
-  "now": "Currently deepening my work in backend engineering and DevOps.",
+  "intro": "TypeScript · Node.js · React",
+  "lead": "Fullstack Developer",
+  "bio": "I build web products from user interfaces and backend logic through to release. I've worked on e-commerce sites, enterprise applications, and internal business systems.",
+  "now": "I also work on infrastructure, release automation, and engineering tools.",
   "selected": "Selected work",
   "projects": "Projects and tools",
   "lan": "Share files and messages on a trusted local network.",
   "dotfiles": "My everyday tools, configured in the open.",
-  "aboutText": "My background is in frontend development and information security education. These days I spend more time on backend systems, infrastructure, and the processes around shipping software.",
+  "aboutText": "I started in frontend development and studied information security. I now work as a fullstack developer. This site collects my case studies and notes on the tools and engineering practices I use.",
   "harness": "A practical guide to setting up coding agents in an existing repository.",
   "skillsx": "A Node.js CLI for installing and verifying agent skills from a versioned registry.",
   "linkRouter": "A macOS menu bar app that routes links to Chrome profiles."

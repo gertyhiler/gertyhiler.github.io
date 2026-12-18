@@ -14,9 +14,9 @@
     "draft": false
   },
   "nextjs-performance": {
-    "title": "Производительность Next.js за пределами интерфейса",
+    "title": "Производительность сайта на Next.js",
     "company": "HornyBox",
-    "summary": "Аудит приложения, кэширование SSR-ответов и работа с инфраструктурой e-commerce платформы.",
+    "summary": "Как мы восстановили ISR, настроили Redis и проверили главную страницу под нагрузкой в k6.",
     "kind": "work",
     "draft": false
   },

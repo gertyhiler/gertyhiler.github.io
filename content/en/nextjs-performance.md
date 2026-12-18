@@ -1,25 +1,20 @@
 ## Context
 
-After the project moved from an external team to in-house development, the existing codebase needed an audit and a refactoring plan. Performance of the server-rendered Next.js application was a separate area of work.
+When HornyBox moved from an external team to in-house development, I audited the application and drew up a refactoring plan. One goal was to keep the site responsive under load. As traffic increased, the homepage slowed down, then requests began timing out or connections dropped.
 
-## My contribution
+## What we changed
 
-I audited the application and developed a refactoring plan. On the client side, I introduced a Flux architecture with Redux and moved business logic into middleware.
+We first restored incremental static regeneration (ISR) in Next.js. We then set up Redis to cache content and catalog data so the site could reuse it and call external services less often. I built a Node.js proxy in front of Next.js to reuse completed server-rendered responses. We scaled the application to 11 replicas.
 
-To address load, I built a Node.js proxy that cached completed SSR responses in front of Next.js. I also worked on backend infrastructure throughput using Redis, clustering, and Docker network optimization.
+We made these changes as part of the same performance effort. After each stage, we increased traffic in k6 until the homepage stopped responding reliably.
 
-## Two separate areas of work
+## What k6 showed
 
-Caching completed responses and optimizing the backend addressed different problems. The first reused the output of server rendering. The second concerned request processing in the backend and its infrastructure.
+- **Before the changes.** The homepage took around 4 seconds to respond. The site stopped loading at around 200 requests per second.
+- **After the changes.** The first response took around 700 ms and repeat responses around 200 ms. In the final k6 run, the homepage handled around 3,000 requests per second. The site was still usable, with occasional timeouts.
 
-This distinction matters when assessing the result: page-serving throughput and API throughput are different measurements.
+These figures describe the homepage under load in the final test configuration. These tests did not measure API throughput.
 
 ## Verification and operations
 
-My work on the project included CI/CD, feature flags, Sentry and Loki, and unit and integration tests. This connected application changes with verification and operation of the system.
-
-## Outcome
-
-I worked on performance at several levels, from frontend architecture to SSR caching and backend infrastructure. This project illustrates how my frontend work expanded into the boundary between applications and operations.
-
-Specific throughput figures will be added once the workload and measurement conditions are clarified.
+Alongside the performance work, I set up CI/CD, feature flags, error tracking in Sentry, and logging in Loki. I used unit and integration tests to check changes.

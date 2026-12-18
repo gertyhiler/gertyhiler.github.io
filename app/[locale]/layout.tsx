@@ -16,7 +16,7 @@ export async function generateMetadata({
   if (!isLocale(locale)) notFound();
   return {
     title: {
-      default: `${dictionaries[locale].name} — Software engineer`,
+      default: `${dictionaries[locale].name} — ${homeContent[locale].lead}`,
       template: `%s — ${dictionaries[locale].name}`,
     },
     description: homeContent[locale].bio,
