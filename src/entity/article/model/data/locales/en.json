@@ -14,9 +14,9 @@
     "draft": false
   },
   "nextjs-performance": {
-    "title": "Next.js performance beyond the interface",
+    "title": "Improving a Next.js site's performance",
     "company": "HornyBox",
-    "summary": "Application auditing, SSR response caching, and infrastructure work for an e-commerce platform.",
+    "summary": "How we restored ISR, configured Redis, and tested the homepage under load with k6.",
     "kind": "work",
     "draft": false
   },

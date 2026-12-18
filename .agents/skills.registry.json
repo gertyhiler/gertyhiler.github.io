@@ -29,6 +29,11 @@
       "type": "git",
       "url": "https://github.com/gertyhiler/skills.git",
       "ref": "refs/heads/main"
+    },
+    "lucasmeijer": {
+      "type": "git",
+      "url": "https://github.com/lucasmeijer/lucas-skills.git",
+      "ref": "main"
     }
   },
   "agents": {
@@ -871,6 +876,18 @@
       "hashes": {
         "payload": "sha256:4e349a81499c554e11e9fa3141d6ea0ecc265370200e3509999d97391106cc52",
         "metadata": "sha256:9ab372ff2bf8a03a19de5966a838732c49efc816edf340031592d411dceabf8d"
+      }
+    },
+    "lplan": {
+      "categoryId": "external",
+      "source": {
+        "id": "lucasmeijer",
+        "path": "skills/lplan",
+        "revision": "fef030e782c9acc4304d5bbbf185610fb03f0bd9"
+      },
+      "hashes": {
+        "payload": "sha256:c0c5d8de76113f061f565cec854d88da651d7c7080f86427aad40dfc4793c6c9",
+        "metadata": null
       }
     }
   }
