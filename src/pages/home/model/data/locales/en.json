@@ -9,6 +9,6 @@
   "dotfiles": "My everyday tools, configured in the open.",
   "aboutText": "I started in frontend development and studied information security. I now work as a fullstack developer. This site collects my case studies and notes on the tools and engineering practices I use.",
   "harness": "A practical guide to setting up coding agents in an existing repository.",
-  "skillsx": "A Node.js CLI for installing and verifying agent skills from a versioned registry.",
+  "skillsx": "A CLI and library for installing skills, managing dependencies and verifying files against a registry.",
   "linkRouter": "A macOS menu bar app that routes links to Chrome profiles."
 }

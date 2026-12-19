@@ -1,0 +1,133 @@
+.map {
+  color: var(--ink);
+  background: var(--wash);
+  padding: clamp(16px, 4vw, 32px);
+  border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+.route {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  color: var(--green);
+  font-size: 14px;
+}
+.route a {
+  display: block;
+  text-decoration: none;
+  border-top: 2px solid var(--green);
+  padding-top: 6px;
+}
+.route a:hover {
+  text-decoration: underline;
+}
+.route span {
+  display: block;
+  font: 12px/1.7 monospace;
+  color: var(--muted);
+}
+.route span::after {
+  content: " ↘";
+  float: right;
+}
+.map h3 {
+  margin: 32px 0 10px;
+  font: 400 24px/1.3 var(--display);
+}
+.map details {
+  position: relative;
+}
+.map details:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 36px;
+  bottom: -14px;
+  width: 1px;
+  background: var(--line);
+  pointer-events: none;
+}
+.map summary {
+  display: grid;
+  grid-template-columns: 30px 1fr auto;
+  gap: 8px;
+  align-items: start;
+  cursor: pointer;
+  padding: 10px 0;
+  font-weight: 500;
+  line-height: 1.45;
+}
+.map summary::-webkit-details-marker {
+  display: none;
+}
+.map summary::after {
+  content: "+";
+  color: var(--green);
+}
+.map details[open] summary::after {
+  content: "−";
+}
+.map summary span {
+  font: 12px/26px monospace;
+  border-radius: 50%;
+  background: var(--wash);
+  border: 1px solid var(--line);
+  text-align: center;
+  width: 28px;
+  color: var(--muted);
+}
+.map summary:hover,
+.map details[open] summary,
+.map a {
+  color: var(--green);
+}
+.map summary:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.map details[open] summary span {
+  background: var(--green);
+  color: var(--wash);
+  border-color: var(--green);
+}
+.map .body {
+  scroll-margin-top: 90px;
+  padding: 0 0 18px 38px;
+  font-size: 15px;
+}
+.map .body p {
+  margin: 0 0 12px;
+}
+.map .body p:nth-child(2) {
+  font-size: 13px;
+  color: var(--muted);
+}
+.map .body p:last-child {
+  font-size: 14px;
+  margin: 0;
+}
+.map .body a {
+  display: inline-block;
+  padding: 3px 0;
+}
+@media (max-width: 600px) {
+  .route {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .map {
+    color-scheme: dark;
+    --wash: #19221d;
+    --line: #37483d;
+    --ink: #f0f4f1;
+    --green: #a1d7b2;
+    --muted: #bdc9c0;
+  }
+  .map ::selection {
+    background: #385e47;
+  }
+}

@@ -7,8 +7,8 @@
     "draft": false
   },
   "agent-context": {
-    "title": "Project Harness for an existing repository",
-    "summary": "Repository instructions, shared commands, reproducible worktrees, and checks that support review.",
+    "title": "From idea to production with AI agents",
+    "summary": "How Project Harness connects a user request to tests, independent review and a release decision, illustrated by a table export.",
     "company": "",
     "kind": "writing",
     "draft": false
@@ -28,8 +28,8 @@
     "draft": false
   },
   "skillsx": {
-    "title": "SkillsX and reproducible agent skills",
-    "summary": "Track source revisions, file hashes, and agent destinations in one registry.",
+    "title": "How SkillsX manages skill dependencies",
+    "summary": "Install one skill and get three. Follow the revisions, detect a local edit and restore the whole chain.",
     "company": "",
     "kind": "writing",
     "draft": false
@@ -37,6 +37,13 @@
   "link-router": {
     "title": "Opening work links in the right Chrome profile",
     "summary": "A macOS menu bar app with hostname rules and a routing preview.",
+    "company": "",
+    "kind": "writing",
+    "draft": false
+  },
+  "project-harness-principles": {
+    "title": "20 principles of Project Harness",
+    "summary": "How I work with AI agents, from finding the right context to checking that the system stays easy to change.",
     "company": "",
     "kind": "writing",
     "draft": false
