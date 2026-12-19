@@ -1,24 +1,147 @@
-## Start with how the repository already works
+A user clicks “Download” on page two of a table. The file contains four rows. So does the screen. The test passes. Why does the user still contact support?
 
-When I bring a coding agent into a project, I first look at how the team runs the application, checks changes, and ships them. I collected an audit checklist, templates, and an adoption sequence in [Project Harness](https://github.com/gertyhiler/project-harness). The audit shows which conventions already work and where the agent needs more context.
+They wanted all 24 rows matching their filter. The developer checked the current page. Given “add an export” and the freedom to decide what success means, an agent could easily write both that implementation and the test that confirms it.
 
-## Give the agent an entry point
+I start by asking how the person requesting the change will decide it works. I collected the practices I use to carry that answer through development, review and release in [Project Harness](https://github.com/gertyhiler/project-harness).
 
-The root `AGENTS.md` explains the project's boundaries and points to its documentation, commands, and working rules. The `.agents/` directory holds agent instructions, skills, and scripts. Stack commands, environments, and decisions live with the project. Reusable procedures can live in skills, with their sources and versions recorded using [SkillsX](https://github.com/gertyhiler/skillsx).
+## From request to next iteration
 
-I document worktree setup alongside the code. A fresh checkout should tell you how to install dependencies and what local configuration is needed to repeat the checks. In this portfolio, `make worktree-setup` installs from the checkout’s own lockfile, and `make doctor` diagnoses its readiness.
+Open a step for actions and tools. Follow the arrows to see where to return when a check fails. Review and CI can run in parallel. Each step lists relevant tools. The team chooses which to use and which checks to require.
 
-## Give people and agents the same commands
+<!-- lifecycle -->
 
-In [this portfolio's repository](https://github.com/gertyhiler/gertyhiler.github.io), `make help` lists the available commands. `make check` runs static checks, `make verify` adds tests, and `make build` produces the static site separately. The command contract describes what each command does. The implementation follows the project's stack.
+## Scope
 
-Put rules that can be checked into tooling. For example, the portfolio's pull request workflow runs checks and builds for a subpath to catch broken links under a deployment base path. A browser review answers a different question about whether the page is readable and its navigation works.
+### 01 · Request
 
-## From a change to a release
+“I want to download the table.” I keep the original wording and ask who opens the file and why. The team chooses how to collect requests.
 
-```text
-Repository audit → rules and commands → implementation
-                 → checks → review → release decision
-```
+Feedback channel
 
-Before implementation, I describe the intended behavior and how to verify it. Afterwards, I record what passed, what remains open, and whether the change reached the live environment. On this portfolio, I review the final diff myself and use the green pull request checks before merging. GitHub Pages publishes the result, then I check the affected public pages. Start with the [audit checklist](https://github.com/gertyhiler/project-harness/blob/main/audit.md) and adopt the parts your repository needs.
+[Next → 02](#step-02)
+
+### 02 · Discovery and triage
+
+Someone copies rows from several pages by hand. We estimate how often this happens and what a mistake costs. The owner decides whether to proceed.
+
+`triage` · `research` · `grill-me` · `investigate`
+
+[Next → 03](#step-03)
+
+### 03 · Specification and plan
+
+Agree on the acceptance criterion. Export all permitted rows matching the filter across pages. Defer custom columns. Split the work into a query, file generation and a button.
+
+`grill-with-docs` · `to-spec` · `to-tickets` · `lplan`
+
+[Next → 04](#step-04)
+
+## Development
+
+### 04 · Context and setup
+
+The agent reads the access rules and runbook, checks the base revision and prepares a separate worktree. It reproduces the table’s behaviour before editing.
+
+`AGENTS.md` · `make worktree-setup` · `make doctor`
+
+[Next → 05](#step-05)
+
+### 05 · Test design
+
+Set up 24 matching rows with a page size of 20. Add one hidden by permissions and one excluded by the filter. Assert the exported IDs and cover an empty result separately.
+
+`design-tests` · `TESTING.md` · `tdd`
+
+[Next → 06](#step-06)
+
+### 06 · Implementation
+
+The agent reuses the table’s permission checks and filters. Pagination stays in the UI. Tests and user instructions change with the code.
+
+`implement` · `organize-code` · `ARCHITECTURE.md`
+
+[Next → 07](#step-07)
+
+### 07 · Local verification
+
+Run the query test and download the file through the UI. Compare all 24 IDs. If a check fails, repeat it on the base revision and record the difference.
+
+`verify-changes` · `make check` · `make test`
+
+[↶ Test issue · 05](#step-05) · [↶ Defect · 06](#step-06) · [Next → 08](#step-08)
+
+## Checks
+
+### 08 · Draft pull or merge request
+
+Hooks cover formatting, the commit message, lint and related tests. Source changes also trigger a full type check where available. With permission to publish, open a draft with the task, SHA and results.
+
+`commit` · `pre-commit` · `commit-msg` · `pre-push`
+
+[Next → 09](#step-09)
+
+### 09 · Independent review
+
+Reviewers inspect the same revision independently without editing it. They check the specification, standards and implementation. Can a direct request expose another user’s rows? Combine confirmed findings and risks into one verdict.
+
+`review` · `review-tests` · `review_direction` · `review_mini`
+
+[↶ Findings · 06](#step-06) · [Next → 10](#step-10)
+
+### 10 · Full CI checks
+
+Alongside review, CI runs formatting checks, lint, type checks, validators and required test suites, then builds the artifact. Record the run link and build revision.
+
+`make verify` · `make build`
+
+[↶ CI failure · 06](#step-06) · [Next → 11](#step-11)
+
+### 11 · Staging and acceptance
+
+On staging, a user with limited access downloads the file from page two. Show the result to the owner. A significant behaviour change, uncertain compatibility or difficult rollback requires their decision.
+
+`deliver-to` · `review-compatibility`
+
+[↶ New requirements · 03](#step-03) · [↶ Rejected · 06](#step-06) · [Next → 12](#step-12)
+
+## Release
+
+### 12 · Release decision
+
+Compare the source and target SHAs, merge method and resulting tree ID. Check that CI, review and acceptance still apply to what will ship. On NO-GO, stop and resolve the blocker or escalate it to the owner.
+
+`check-release`
+
+[↶ Fix · 06](#step-06) · [↶ Recheck · 10](#step-10) · [↶ Owner decision · 11](#step-11) · [GO → 13](#step-13)
+
+### 13 · Merge, deploy and verify
+
+After GO, act within the agreed permissions. Record the merged SHA and the revision actually deployed. Repeat the download with safe data in production. Close the task against its acceptance criteria.
+
+`Git` · `CI/CD` · `docs/workflows/`
+
+[Next → 14](#step-14)
+
+### 14 · Observation and feedback
+
+Watch errors and generation time for large files. If a download times out, record the conditions and open a new request. Run an architecture audit only when explicitly requested.
+
+`investigate` · `debug` · `architecture-audit`
+
+[↶ New request · 01](#step-01)
+
+<!-- lifecycle -->
+
+## What changes after review
+
+Suppose the access check on the main branch changes during review. The export returned exactly 24 rows on the earlier revision. After merging it might return 25, including the hidden one. Before release I inspect the resulting tree and repeat the affected checks. If the change touches what the owner accepted, I take that scenario back to them.
+
+I report three facts separately. The build passed. The intended revision reached production. A user with limited access received exactly the rows they were allowed to see. Each claim needs its own evidence.
+
+## Adopting the process
+
+I start with a [repository audit](https://github.com/gertyhiler/project-harness/blob/main/audit.md). I put boundaries and links to instructions in `AGENTS.md`, keep skills and scripts in `.agents/`, and give the team and agents the same commands to run and verify changes.
+
+For adoption and updates I use `ph start`, `ph inspect .` and `ph context .`. The team can then work from repository instructions without running PH. Priorities, environment access and release authority stay with the team.
+
+[All stages and rules in Markdown](https://github.com/gertyhiler/project-harness/blob/main/docs/product-lifecycle.md)

@@ -1,0 +1,47 @@
+.contents {
+  padding: 20px 24px;
+  background: var(--wash);
+  color: var(--green);
+  font-size: 15px;
+}
+.contents > p:first-child {
+  color: var(--muted);
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+.contents ol {
+  margin: 0;
+  padding-left: 25px;
+  list-style: decimal-leading-zero;
+}
+.contents li {
+  padding: 4px 0 4px 4px;
+}
+.contents li::marker {
+  color: var(--muted);
+  font: 12px monospace;
+}
+.chapter {
+  overflow-wrap: anywhere;
+}
+.chapter h2[id] {
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+  font: 400 29px/1.25 var(--display);
+}
+.chapter h3 {
+  font-size: 17px;
+  line-height: 1.4;
+  margin: 28px 0 8px;
+  color: var(--green);
+}
+.chapter blockquote {
+  margin: 0 0 12px;
+  padding: 12px 18px;
+  font-size: 15px;
+  border-left: 2px solid var(--green);
+  background: var(--wash);
+}
+.chapter blockquote p:last-child {
+  margin-bottom: 0;
+}

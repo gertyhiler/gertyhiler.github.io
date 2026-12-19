@@ -3,7 +3,12 @@ import { SiteLink as Link } from "@/shared/ui/site-link";
 import { articleCatalog } from "@/entity/article";
 import styles from "./writing-summary.module.css";
 
-const writingSlugs = ["agent-context", "skillsx", "link-router"] as const;
+const writingSlugs = [
+  "project-harness-principles",
+  "agent-context",
+  "skillsx",
+  "link-router",
+] as const;
 
 export function WritingSummary({ locale }: { locale: Locale }) {
   const articles = articleCatalog[locale];
