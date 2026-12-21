@@ -24,6 +24,8 @@ Feedback channel
 
 Someone copies rows from several pages by hand. We estimate how often this happens and what a mistake costs. The owner decides whether to proceed.
 
+If the owner has already agreed to the export, we use that decision. Before posting our findings, we check the tracker rules. If the export could expose someone else’s rows, we consult the access policy and find out who can authorise the change before writing code.
+
 `triage` · `research` · `grill-me` · `investigate`
 
 [Next → 03](#step-03)
@@ -54,9 +56,11 @@ Set up 24 matching rows with a page size of 20. Add one hidden by permissions an
 
 [Next → 06](#step-06)
 
-### 06 · Implementation
+### 06 · Implementation and first draft
 
 The agent reuses the table’s permission checks and filters. Pagination stays in the UI. Tests and user instructions change with the code.
+
+Push the first meaningful commit with the export contract as soon as required checks pass. Open a draft PR or MR with the task, SHA and remaining work. Push each subsequent meaningful commit unless project rules specify another cadence. Resolve blockers and retry with hooks enabled.
 
 `implement` · `organize-code` · `ARCHITECTURE.md`
 
@@ -72,9 +76,9 @@ Run the query test and download the file through the UI. Compare all 24 IDs. If 
 
 ## Checks
 
-### 08 · Draft pull or merge request
+### 08 · Review preparation
 
-Hooks cover formatting, the commit message, lint and related tests. Source changes also trigger a full type check where available. With permission to publish, open a draft with the task, SHA and results.
+Check working files, index, remote SHA and the open PR or MR. Update scope and results. If work remains local, record the reason, branch and next action in the tracker and handoff.
 
 `commit` · `pre-commit` · `commit-msg` · `pre-push`
 
