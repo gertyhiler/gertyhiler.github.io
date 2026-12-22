@@ -80,7 +80,7 @@ Renaming a column and widening access to data can each take one line of code. An
 
 The team records which actions it authorises in advance and what evidence each one needs in its delivery policy. If fixing the heading turns out to require a change to access rights, the agent reassesses the risk before proceeding.
 
-**Publish early, update continuously.** When I request implementation, the agent can by default create a task branch, commit, push and open a draft PR or MR. Project and user restrictions take precedence. Merge and release require separate authority. A colleague can find and continue the work from the first meaningful commit.
+**Publish early, update continuously.** When I request implementation, the agent can by default create a task branch, commit, push and open a draft PR or MR. Project and user restrictions take precedence. Merge and release require separate authority. The agent commits the first self-contained result as soon as it passes the required checks. A colleague can then pick up the work before the whole task is complete. If a step is blocked, the agent continues independent work and resolves the cause within its authority.
 
 ### 11. Isolation & Reproducibility
 

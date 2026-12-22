@@ -60,7 +60,7 @@ Set up 24 matching rows with a page size of 20. Add one hidden by permissions an
 
 The agent reuses the table’s permission checks and filters. Pagination stays in the UI. Tests and user instructions change with the code.
 
-Push the first meaningful commit with the export contract as soon as required checks pass. Open a draft PR or MR with the task, SHA and remaining work. Push each subsequent meaningful commit unless project rules specify another cadence. Resolve blockers and retry with hooks enabled.
+Once the export contract is agreed, run the mandatory commit checks and commit it immediately. Implementation of the export can follow. Push as soon as the required push checks pass. Open a draft PR or MR with the task, SHA and remaining work. Push each subsequent meaningful commit unless project rules specify another cadence. If a hook rejects the push, continue independent work such as writing export tests. Fix the cause within your authority and retry with hooks enabled. Ask the owner if additional permissions are needed.
 
 `implement` · `organize-code` · `ARCHITECTURE.md`
 
