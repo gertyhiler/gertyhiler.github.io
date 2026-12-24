@@ -8,7 +8,7 @@
   },
   "agent-context": {
     "title": "From idea to production with AI agents",
-    "summary": "How Project Harness connects a user request to tests, independent review and a release decision, illustrated by a table export.",
+    "summary": "Follow a table export from request to release, including a review finding outside the task and a demonstration on staging.",
     "company": "",
     "kind": "writing",
     "draft": false
@@ -43,7 +43,7 @@
   },
   "project-harness-principles": {
     "title": "20 principles of Project Harness",
-    "summary": "How I work with AI agents, from finding the right context to checking that the system stays easy to change.",
+    "summary": "How I check which project decisions still apply, what a reviewer should flag and who can authorise a fix.",
     "company": "",
     "kind": "writing",
     "draft": false

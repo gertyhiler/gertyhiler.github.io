@@ -108,6 +108,8 @@ _A separate reviewer independently checks the result._
 
 The author tested the download button. A reviewer takes the same revision and checks what happens when a request bypasses the UI. Each material finding needs a trigger and a consequence. After a fix I record what was checked again and what remains outside the review.
 
+I give reviewers the agreed limits and any accepted risks, including where they apply. A reviewer can reproduce a sorting bug on both the base and the candidate. That gives me a useful finding. It takes a separate decision to add a sorting fix to the export task.
+
 ### 15. Integration Candidate Verification
 
 _Verify the actual result of integrating the change._
@@ -145,6 +147,8 @@ First I check whether the requirements really match. A background export might n
 During a normal task an agent can simplify the solution within scope. If the problem keeps appearing across modules, I request a separate architecture audit. I compare several real changes against the rules in force at the time. I distinguish new regressions from inherited debt, unfinished migrations and deliberate exceptions.
 
 The audit ends with a discussion. A systemic fix requires the owner’s decision. After an agreed change I exercise both paths again and check whether the rule still needs a second edit elsewhere. That shows exactly what became easier to maintain.
+
+Before copying a worker I check which module owns access decisions today. A migration may have left an old worker in place for archived files only. I follow the current contract and test that the existing download still works.
 
 ### 19. Continuous Evolution
 
