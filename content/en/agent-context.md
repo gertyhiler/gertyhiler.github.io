@@ -24,6 +24,10 @@ Feedback channel
 
 Someone copies rows from several pages by hand. We estimate how often this happens and what a mistake costs. The owner decides whether to proceed.
 
+If the owner has already agreed to the export, we use that decision. Before posting our findings, we check the tracker rules. If the export could expose someone else’s rows, we consult the access policy and find out who can authorise the change before writing code.
+
+We identify who accepts the result and which changes they need to see. We check the current access decision, its exceptions and any later revisions. If the team ruled out filtering on the client, approval to export leaves that restriction in force.
+
 `triage` · `research` · `grill-me` · `investigate`
 
 [Next → 03](#step-03)
@@ -54,9 +58,11 @@ Set up 24 matching rows with a page size of 20. Add one hidden by permissions an
 
 [Next → 06](#step-06)
 
-### 06 · Implementation
+### 06 · Implementation and first draft
 
-The agent reuses the table’s permission checks and filters. Pagination stays in the UI. Tests and user instructions change with the code.
+Before coding, the agent finds a comparable export in another module and checks it against current architectural decisions. The export reuses the table’s permission checks and filters. Pagination stays in the UI. Tests and user instructions change with the code.
+
+Once the export contract is agreed, run the mandatory commit checks and commit it immediately. Implementation of the export can follow. Push as soon as the required push checks pass. Open a draft PR or MR with the task, SHA and remaining work. Push each subsequent meaningful commit unless project rules specify another cadence. If a hook rejects the push, continue independent work such as writing export tests. Fix the cause within your authority and retry with hooks enabled. Ask the owner if additional permissions are needed.
 
 `implement` · `organize-code` · `ARCHITECTURE.md`
 
@@ -72,9 +78,9 @@ Run the query test and download the file through the UI. Compare all 24 IDs. If 
 
 ## Checks
 
-### 08 · Draft pull or merge request
+### 08 · Review preparation
 
-Hooks cover formatting, the commit message, lint and related tests. Source changes also trigger a full type check where available. With permission to publish, open a draft with the task, SHA and results.
+Check working files, index, remote SHA and the open PR or MR. Update scope and results. If work remains local, record the reason, branch and next action in the tracker and handoff.
 
 `commit` · `pre-commit` · `commit-msg` · `pre-push`
 
@@ -84,9 +90,11 @@ Hooks cover formatting, the commit message, lint and related tests. Source chang
 
 Reviewers inspect the same revision independently without editing it. They check the specification, standards and implementation. Can a direct request expose another user’s rows? Combine confirmed findings and risks into one verdict.
 
-`review` · `review-tests` · `review_direction` · `review_mini`
+We compare each finding with the base and the agreed scope. The implementer fixes lost filters and missed requirements. An existing sorting issue goes in the review record. If it blocks delivery, we ask the owner. Across restarts and release checks we allow at most two full rounds for this task, then verify fixes directly. Missing mandatory review still blocks release.
 
-[↶ Findings · 06](#step-06) · [Next → 10](#step-10)
+`review` · `review-tests` · `review_direction`
+
+[↶ In-scope fixes · 06](#step-06) · [Next → 10](#step-10)
 
 ### 10 · Full CI checks
 
@@ -100,6 +108,8 @@ Alongside review, CI runs formatting checks, lint, type checks, validators and r
 
 On staging, a user with limited access downloads the file from page two. Show the result to the owner. A significant behaviour change, uncertain compatibility or difficult rollback requires their decision.
 
+We revisit acceptance against the diff. For a new error message we show the full screen with representative data at the affected widths and record the decision against the revision. A demonstration can run on an authorised staging environment while technical checks continue. Screenshots alone leave acceptance open.
+
 `deliver-to` · `review-compatibility`
 
 [↶ New requirements · 03](#step-03) · [↶ Rejected · 06](#step-06) · [Next → 12](#step-12)
@@ -108,7 +118,7 @@ On staging, a user with limited access downloads the file from page two. Show th
 
 ### 12 · Release decision
 
-Compare the source and target SHAs, merge method and resulting tree ID. Check that CI, review and acceptance still apply to what will ship. On NO-GO, stop and resolve the blocker or escalate it to the owner.
+Compare the source and target SHAs, merge method and resulting tree ID. Check that CI, review and acceptance still apply to what will ship. On NO-GO, pause release. Resolve the blocker within scope or escalate it to the owner.
 
 `check-release`
 
