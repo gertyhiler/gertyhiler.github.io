@@ -60,7 +60,7 @@ Set up 24 matching rows with a page size of 20. Add one hidden by permissions an
 
 ### 06 · Implementation and first draft
 
-The agent reuses the table’s permission checks and filters. Pagination stays in the UI. Tests and user instructions change with the code.
+Before coding, the agent finds a comparable export in another module and checks it against current architectural decisions. The export reuses the table’s permission checks and filters. Pagination stays in the UI. Tests and user instructions change with the code.
 
 Once the export contract is agreed, run the mandatory commit checks and commit it immediately. Implementation of the export can follow. Push as soon as the required push checks pass. Open a draft PR or MR with the task, SHA and remaining work. Push each subsequent meaningful commit unless project rules specify another cadence. If a hook rejects the push, continue independent work such as writing export tests. Fix the cause within your authority and retry with hooks enabled. Ask the owner if additional permissions are needed.
 
